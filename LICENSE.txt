@@ -1,0 +1,115 @@
+WHATTHEFILES — LICENCIA DE USO PROPIETARIA
+Copyright © 2026 Juan Armand Barrón Lugo. Todos los derechos reservados.
+Versión 1.0
+
+Lea estos términos antes de usar WhatTheFiles (el «Software»). Al activar una
+licencia, instalar o usar el Software usted (el «Usuario») acepta estos términos.
+Si no está de acuerdo, no instale ni use el Software.
+
+1. TITULARIDAD
+El Software, su código fuente, diseño, interfaz, nombre, ícono y documentación son
+propiedad exclusiva de Juan Armand Barrón Lugo (el «Titular»). El Software se
+LICENCIA, no se vende. Ningún derecho se transfiere al Usuario salvo los
+expresamente concedidos aquí; todos los demás quedan reservados.
+
+2. LICENCIA CONCEDIDA
+Con una clave de licencia válida emitida por el Titular, se concede al Usuario una
+licencia limitada, no exclusiva, intransferible, no sublicenciable y revocable para
+instalar y usar el Software, en el número de equipos que su clave autorice, con el
+único fin de inventariar y analizar sus propios documentos.
+
+3. PROHIBICIONES
+Queda estrictamente prohibido, sin autorización previa y por escrito del Titular:
+  a) Comercializar el Software: venderlo, revenderlo, alquilarlo, arrendarlo,
+     prestarlo, sublicenciarlo, ofrecerlo como servicio a terceros o incluirlo en
+     cualquier producto o servicio comercial, con o sin fines de lucro.
+  b) Crear obras derivadas: modificar, adaptar, traducir, mejorar o crear cualquier
+     producto o servicio basado en el Software o en cualquier parte de él, y
+     comercializar tales obras derivadas.
+  c) Copiar o distribuir el Software, el instalador o las actualizaciones, ni
+     regalarlos, compartirlos, publicarlos o ponerlos a disposición de terceros.
+  d) Compartir, transferir, publicar o vender claves de licencia, o usar una misma
+     clave en más equipos de los autorizados.
+  e) Descompilar, desensamblar, aplicar ingeniería inversa, extraer el código
+     fuente, ni intentar descubrir sus algoritmos o claves, salvo en la medida en
+     que la ley aplicable lo permita expresamente a pesar de esta prohibición.
+  f) Eludir, desactivar, alterar o eliminar los mecanismos de licenciamiento,
+     identificación de equipo, validación remota o actualización del Software.
+  g) Eliminar o alterar avisos de copyright, marcas o identificaciones del Software.
+
+El uso ordinario del Software por un Usuario con licencia vigente para analizar sus
+propios documentos, incluso dentro de su actividad profesional u organización, no
+constituye «comercialización del Software» en el sentido de este apartado.
+
+4. VALIDACIÓN REMOTA Y REVOCACIÓN
+El Usuario acepta que el Software se conecte periódicamente a un servidor del
+Titular para validar la licencia, enviando la clave de licencia, un identificador
+anónimo del equipo (derivado de su hardware) y el nombre del equipo. El Titular
+puede suspender o revocar una licencia en cualquier momento si hay
+incumplimiento de estos términos, uso no autorizado, o por otras razones
+razonables. Al revocarse, el Software dejará de funcionar. Sin conexión, el
+Software puede funcionar de forma limitada durante un máximo de 72 horas.
+
+5. SERVICIOS DE TERCEROS Y DATOS DEL USUARIO
+El Software utiliza la API de Google Gemini mediante una clave que el propio
+Usuario proporciona y que se guarda cifrada en su equipo. El contenido de los
+documentos analizados se envía a Google para su procesamiento. Con claves de la
+capa gratuita, Google puede usar esos datos para mejorar sus modelos. El Usuario
+es el único responsable de la clave, de los costos o límites de su cuenta, del
+contenido que decida analizar y de contar con derecho a enviarlo a Google. El
+Titular no recibe, almacena ni tiene acceso a los documentos del Usuario ni a su
+clave de Gemini.
+
+6. COMPONENTES DE TERCEROS
+El Software incluye componentes de código abierto (por ejemplo Electron y otras
+bibliotecas) que se rigen por sus propias licencias, cuyos avisos se distribuyen con
+el Software. Esta licencia se aplica únicamente al código y contenidos propios de
+WhatTheFiles y no limita los derechos que tales licencias otorguen sobre esos
+componentes.
+
+7. ACTUALIZACIONES
+El Software puede descargar e instalar actualizaciones, que quedan sujetas a estos
+términos. El Titular no está obligado a ofrecer soporte, mantenimiento ni nuevas
+versiones.
+
+8. SIN GARANTÍA
+EL SOFTWARE SE ENTREGA «TAL CUAL», SIN GARANTÍAS DE NINGUNA CLASE, EXPRESAS O
+IMPLÍCITAS, INCLUIDAS COMERCIABILIDAD, IDONEIDAD PARA UN FIN PARTICULAR Y AUSENCIA
+DE ERRORES. Los resúmenes y evaluaciones generados por inteligencia artificial
+pueden ser inexactos o incompletos; el Usuario debe verificarlos antes de basar
+decisiones en ellos.
+
+9. LIMITACIÓN DE RESPONSABILIDAD
+En la máxima medida permitida por la ley, el Titular no será responsable de daños
+indirectos, incidentales, especiales o consecuentes, pérdida de datos, de
+beneficios o de negocio, derivados del uso o la imposibilidad de usar el Software.
+La responsabilidad total del Titular no excederá lo que el Usuario haya pagado por
+la licencia en los 12 meses anteriores al reclamo.
+
+10. TERMINACIÓN
+Esta licencia termina automáticamente si el Usuario incumple cualquiera de estos
+términos. Al terminar, el Usuario debe dejar de usar el Software y eliminarlo de
+sus equipos. Los apartados 1, 3, 5, 8, 9 y 11 subsisten a la terminación. El
+incumplimiento puede dar lugar a acciones civiles y penales conforme a la ley
+aplicable en materia de derechos de autor y propiedad intelectual.
+
+11. LEY APLICABLE
+Estos términos se rigen por las leyes del país de residencia del Titular, y las
+controversias se someterán a los tribunales competentes de su domicilio, salvo que
+la ley imperativa aplicable disponga otra cosa.
+
+12. CONTACTO
+Para solicitar permisos especiales (por ejemplo, uso comercial o redistribución),
+escriba al Titular: juanbarronlugo@gmail.com
+
+------------------------------------------------------------------------------
+ENGLISH SUMMARY (the Spanish text above prevails in case of discrepancy)
+WhatTheFiles is proprietary software. Copyright © 2026 Juan Armand Barrón Lugo.
+All rights reserved. You receive a limited, non-transferable, revocable license to
+use it with a valid license key. You may NOT sell, resell, rent, sublicense,
+redistribute, share or commercialize the Software; create or commercialize
+derivative works; share license keys; reverse engineer it; or bypass its licensing
+mechanisms. The Software validates your license online and may be revoked for
+breach. Documents you analyze are sent to Google Gemini using your own API key.
+The Software is provided "AS IS" without warranty. Third-party open-source
+components remain under their own licenses.
